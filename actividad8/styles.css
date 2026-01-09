@@ -1,0 +1,33 @@
+.d1 {
+    background-color: lightblue;
+}
+
+.d2 {
+    background-color: lightcoral;
+}
+
+.d3 {
+    background-color: lightgreen;
+}
+
+.d4 {
+    background-color: lightpink;
+}
+
+.d5 {
+    background-color: yellow;
+    grid-column: span 2;
+    grid-row: span 2;
+
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    background-color: lightgray;
+    font-size: 40px;
+    width: 100%;
+    grid-row-gap: 10px;
+    grid-column-gap: 10px;
+}
